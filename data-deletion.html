@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Data Deletion — Daily Wisdom Studio</title>
+  <meta name="description" content="Instructions to revoke Facebook permissions and delete local data in Daily Wisdom Studio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Lora:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-logo" aria-hidden="true">悟</span>
+        <span class="brand-text">
+          <strong>Daily Wisdom Studio</strong>
+          <small>一日一悟 · Policy</small>
+        </span>
+      </a>
+      <nav class="nav-actions" aria-label="Primary">
+        <a class="nav-link" href="./index.html">
+          <span data-lang="en">Privacy Policy</span>
+          <span data-lang="vi">Chính sách bảo mật</span>
+        </a>
+        <a class="nav-link active" href="./data-deletion.html">
+          <span data-lang="en">Data Deletion</span>
+          <span data-lang="vi">Xóa dữ liệu</span>
+        </a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-set-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="vi">VI</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="hero">
+      <span class="hero-eyebrow">
+        <span data-lang="en">Account Control &amp; Data Removal</span>
+        <span data-lang="vi">Kiểm soát tài khoản &amp; Xóa dữ liệu</span>
+      </span>
+      <h1>
+        <span data-lang="en">User Data Deletion Instructions</span>
+        <span data-lang="vi">Hướng dẫn thu hồi quyền &amp; xóa dữ liệu người dùng</span>
+      </h1>
+      <p class="meta-line">
+        <span data-lang="en">Last updated: November 28, 2026</span>
+        <span data-lang="vi">Cập nhật lần cuối: 28/11/2026</span>
+      </p>
+    </div>
+
+    <!-- ENGLISH VERSION -->
+    <div data-lang="en">
+      <section class="card">
+        <h2>Overview</h2>
+        <p>
+          <strong>Daily Wisdom Studio</strong> operates locally on the user's computer and does not maintain a remote
+          centralized user database. You can revoke Facebook permissions and delete all locally stored credentials,
+          Page metadata, and publishing records at any time using the steps below.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Method 1: Revoke Access via Facebook Settings</h2>
+        <ol>
+          <li>Log in to your Facebook account and open <strong>Settings &amp; Privacy → Settings</strong>.</li>
+          <li>In the left menu, go to <strong>Security and Login → Business Integrations</strong> (or visit <code>facebook.com/settings?tab=business_tools</code>).</li>
+          <li>Locate <strong>Daily Wisdom Studio</strong> in the active integrations list.</li>
+          <li>Click <strong>Remove</strong> and confirm to immediately revoke all granted Page permissions and tokens.</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>Method 2: Disconnect &amp; Delete Data Inside Daily Wisdom Studio</h2>
+        <ol>
+          <li>Open Daily Wisdom Studio and navigate to the <strong>Publishing</strong> page.</li>
+          <li>In the <strong>Facebook Page Connection (Reels)</strong> card, click <strong>Disconnect</strong> to clear the stored Page Access Token and Page profile cache.</li>
+          <li>(Optional) In the <strong>YouTube Account Connection</strong> card, click <strong>Disconnect</strong> to remove local YouTube OAuth tokens.</li>
+          <li>To remove all remaining local publishing history and database records, delete the local application database and protected secret file stored in your local workspace / <code>%LOCALAPPDATA%\DailyWisdomStudio\secrets</code> (and remove any entry under Windows Credential Manager if present).</li>
+        </ol>
+        <div class="callout">
+          Disconnecting or deleting local data does not automatically delete videos already published to your Facebook Page or YouTube channel; you can manage or delete published Reels directly on Facebook.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Method 3: Request Administrator Assistance</h2>
+        <p>
+          If you would like the application administrator to assist with verifying data removal or revoking access,
+          please send a request with your Facebook Page ID or name to:
+        </p>
+        <p><strong>Email:</strong> <a href="mailto:[YOUR CONTACT EMAIL]">[YOUR CONTACT EMAIL]</a></p>
+        <p>Requests are processed within 7 business days.</p>
+      </section>
+    </div>
+
+    <!-- VIETNAMESE VERSION -->
+    <div data-lang="vi">
+      <section class="card">
+        <h2>Tổng quan</h2>
+        <p>
+          <strong>Daily Wisdom Studio</strong> vận hành cục bộ trên máy tính của người dùng và không lưu trữ dữ liệu người dùng
+          trên máy chủ tập trung từ xa. Bạn có thể thu hồi quyền Facebook và xóa toàn bộ thông tin xác thực, dữ liệu Trang
+          và lịch sử đăng bài cục bộ bất kỳ lúc nào theo các bước dưới đây.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Cách 1: Thu hồi quyền trực tiếp trên Facebook</h2>
+        <ol>
+          <li>Đăng nhập tài khoản Facebook và mở <strong>Cài đặt &amp; quyền riêng tư → Cài đặt</strong>.</li>
+          <li>Chọn mục <strong>Bảo mật và đăng nhập → Tích hợp kinh doanh (Business Integrations)</strong> (hoặc truy cập <code>facebook.com/settings?tab=business_tools</code>).</li>
+          <li>Tìm ứng dụng <strong>Daily Wisdom Studio</strong> trong danh sách đang hoạt động.</li>
+          <li>Nhấn <strong>Gỡ (Remove)</strong> và xác nhận để thu hồi ngay lập tức mọi quyền và token đã cấp.</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>Cách 2: Ngắt kết nối &amp; xóa dữ liệu trong Daily Wisdom Studio</h2>
+        <ol>
+          <li>Mở ứng dụng Daily Wisdom Studio và truy cập mục <strong>Xuất bản (Publishing)</strong>.</li>
+          <li>Tại thẻ <strong>Facebook Page Connection (Reels)</strong>, nhấn <strong>Disconnect</strong> để xóa Page Access Token và thông tin Trang đã lưu.</li>
+          <li>(Tuỳ chọn) Tại thẻ <strong>YouTube Account Connection</strong>, nhấn <strong>Disconnect</strong> để xóa OAuth token của YouTube.</li>
+          <li>Để xóa toàn bộ lịch sử xuất bản và dữ liệu cục bộ còn lại, hãy xóa tệp cơ sở dữ liệu cục bộ và thư mục lưu thông tin bảo mật tại <code>%LOCALAPPDATA%\DailyWisdomStudio\secrets</code> (cũng như mục tương ứng trong Windows Credential Manager nếu có).</li>
+        </ol>
+        <div class="callout">
+          Việc ngắt kết nối hoặc xóa dữ liệu cục bộ không tự động xóa các video đã được đăng công khai trên Trang Facebook hoặc kênh YouTube; bạn có thể quản lý hoặc xóa video đã đăng trực tiếp trên Facebook.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Cách 3: Yêu cầu quản trị viên hỗ trợ</h2>
+        <p>
+          Nếu bạn cần quản trị viên hỗ trợ kiểm tra hoặc xóa dữ liệu liên quan đến Trang của bạn,
+          vui lòng gửi email kèm Tên hoặc ID Trang Facebook tới địa chỉ:
+        </p>
+        <p><strong>Email:</strong> <a href="mailto:[YOUR CONTACT EMAIL]">[YOUR CONTACT EMAIL]</a></p>
+        <p>Yêu cầu sẽ được xử lý trong vòng 7 ngày làm việc.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span>Daily Wisdom Studio (一日一悟)</span>
+    <span>
+      <a href="./index.html">Privacy Policy</a> ·
+      <a href="./data-deletion.html">User Data Deletion</a>
+    </span>
+  </footer>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var initial = params.get("lang") === "vi" ? "vi" : "en";
+      function setLang(lang) {
+        document.documentElement.lang = lang;
+        document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-set-lang") === lang);
+        });
+      }
+      document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          setLang(btn.getAttribute("data-set-lang"));
+        });
+      });
+      setLang(initial);
+    })();
+  </script>
+</body>
+</html>
